@@ -1,7 +1,7 @@
 ---
 name: work-ledger
-description: "Use when purging context. Recall what was asked and what was done."
-version: 0.1.0
+description: "Recall what was asked and what was done across resets."
+version: 0.1.1
 author: Hermes Agent
 license: MIT
 platforms: [linux, macos]

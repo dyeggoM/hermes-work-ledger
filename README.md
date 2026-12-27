@@ -123,4 +123,11 @@ with the `prompt-compact.md` guards enforced by code, a session-start hook for H
 `resume` automatically, and a recall benchmark (plant N requests/decisions/failures, purge, measure how
 much of the pack is recoverable).
 
-MIT — see [`LICENSE`](LICENSE).
+## Credits
+
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — the `SKILL.md` format this skill follows.
+- Nothing external: the ledger, CLI and tests are original work in this repository.
+
+## License
+
+MIT — see [`LICENSE`](LICENSE) (Copyright (c) 2026 Juan Diego Morales del Corral).
